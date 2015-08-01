@@ -3,7 +3,7 @@
 - install JDK as usual, make sure to let JDK add new variables to your system
 - After install, open up your command line and make sure the following outputs look correkt: 
   - `java -version`  - this should be something like 1.7.0_79
-  - `echo $JAVA_HOME` - this should be something /Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home
+  - `echo $JAVA_HOME` - this should be something like /Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home or /usr/lib/jvm/java-8-oracle
 
 ### Step 2 - Clone the git repo
 - In your command line, or your favorite Git Application, clone this repo to your desired location. `git clone git@github.com:dularion/streama.git`.
