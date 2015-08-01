@@ -10,7 +10,7 @@ reconnect afterward
 #### Setup Tomcat and MySQL
 ```
 apt-get install tomcat7
-apt-get install mysql
+apt-get install mysql-server
 mysql> CREATE DATABASE streama;
 ```
 * For installing tomcat, this tutorial is fantastic: [Tomcat7 on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-7-on-ubuntu-14-04-via-apt-get)
