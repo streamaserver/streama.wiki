@@ -76,4 +76,4 @@ If everything worked out all right, you should now be able to access the applica
 
 # Extras
 - If you have iptables running, make sure to add port 8080 to the Allowed list. 
-- If you want to add SSL to the application, you can either use nginx or the native functionality in tomcat. 
+- If you want to add SSL to the application, you can either use nginx or the native functionality in tomcat. [rhulha](https://github.com/rhulha) wrote a comprehensive tutorial for this: https://github.com/dularion/streama/wiki/SSL-tutorial-for-ubuntu-and-www.startssl.com
