@@ -43,7 +43,7 @@ git clone git@github.com:dularion/streama.git
 cd streama
 ./grailsw war ROOT.war -Dgrails.env=production
 ```
-Note: for this step you need JDK. If you compile the war locally, just install it from [oracle.com](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html). For Ubuntu, @TheConnMan suggested the following
+Note: for this step you need JDK. If you compile the war locally, just install it from [oracle.com](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html). For Ubuntu, [@TheConnMan](https://github.com/TheConnMan) suggested the following
 > I ended up using the following script (along with some additions to ~/.bashrc) to add the JAVA_HOME variable.
 > wget --no-check-certificate https://github.com/aglover/ubuntu-equip/raw/master/equip_java7_64.sh && bash equip_java7_64.sh
 
