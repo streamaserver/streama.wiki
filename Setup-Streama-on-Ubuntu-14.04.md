@@ -17,6 +17,8 @@ mysql> CREATE DATABASE streama;
 
 * For installing mysql, this tutorial may be partly helpful: [LAMP on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-14-04)
 
+By default the application assumes a db-login of username "root", no password. If you wish to change this, edit the settings in the production-section of `grails-app/conf/DataSource.groovy`
+
 #### Install Mail Server (optional)
 By default the application assumes the default mail server configured at localhost on port 25. You install simply by using
 ```
