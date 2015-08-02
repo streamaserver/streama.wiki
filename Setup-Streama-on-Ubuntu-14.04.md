@@ -35,7 +35,7 @@ mkdir /data/streama
 chown tomcat7:tomcat7 /data/streama
 ```
 
-#### Get the Streama ROOT.war
+#### Compile the Streama ROOT.war
 This can be done either on your local machine or on the remote server
 ```
 cd /wherever/you/want/to/put/streama
@@ -43,6 +43,9 @@ git clone git@github.com:dularion/streama.git
 cd streama
 ./grailsw war ROOT.war -Dgrails.env=production
 ```
+Note: for this step you need JDK. If you compile the war locally, just install it from [oracle.com](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html). For Ubuntu, @TheConnMan suggested the following
+> I ended up using the following script (along with some additions to ~/.bashrc) to add the JAVA_HOME variable.
+> wget --no-check-certificate https://github.com/aglover/ubuntu-equip/raw/master/equip_java7_64.sh && bash equip_java7_64.sh
 
 #### Deploy to Tomcat
 
@@ -77,5 +80,6 @@ If everything worked out all right, you should now be able to access the applica
 
 
 # Extras
+- What really comes in handy after a while is a Jenkins setup to deploy the application (and all your other applications for that matter! It is really handy). If you are interested in a tutorial, write an issue for me please :) 
 - If you have iptables running, make sure to add port 8080 to the Allowed list. 
 - If you want to add SSL to the application, you can either use nginx or the native functionality in tomcat. [rhulha](https://github.com/rhulha) wrote a comprehensive tutorial for this: https://github.com/dularion/streama/wiki/SSL-tutorial-for-ubuntu-and-www.startssl.com
