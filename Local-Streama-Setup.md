@@ -1,7 +1,7 @@
 ### Step 1 - JDK
 - If you don't have it already, go ahead and download a copy of [JDK7 (Oracle)](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
 - install JDK as usual, make sure to let JDK add new variables to your system
-- After install, open up your command line and make sure the following outputs look correkt: 
+- After install, open up your command line and make sure the following outputs look correct: 
   - `java -version`  - this should be something like 1.7.0_79
   - `echo $JAVA_HOME` - this should be something like _/Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home_ or _/usr/lib/jvm/java-8-oracle_
 
@@ -20,7 +20,7 @@
 ### Step 5 - Run the application
 - open your command line tool 
 - navigate to the directory of the repo. for instance `cd /projects/streama`
-- on windows, run `grailsw.bat run-war`
+- on Windows, run `grailsw.bat run-war`
 - on a unix-system (Ubuntu, Mac, etc), run `./grailsw run-war`
 - This command will download the local version of grails and run the app under http://localhost:8080/streama
 
@@ -31,17 +31,14 @@
   - enter the Upload Directory that you created in step 4 & verify if the application has access by pressing the "verify" button
   - enter your API-Key for theMovieDb.org & verify
 
-
 If Everything worked out all right, you are now ready to use the application! 
-
-
 
 # Troubleshooting
 #### Upload Directory
 - if the application cannot verify your Upload Directory, make sure you have the right permissions for the folder. If the app is running in a different user, make sure to add read/write permissions for the group or even all on the folder, through something like this `chmod g+rw your/directory` or `chmod ga+rw your/directory`
 
 #### Startup problems
-- if your application throws errors on startup and won't deploy, make sure that your $JAVA_HOME is set correctly. It needs to point to your installation of JDK not JRE, and it needs to be version 1.7.x, not 1.6.x or 1.8.x.
+- if your application throws errors on startup and won't deploy, make sure that your `$JAVA_HOME` is set correctly. It needs to point to your installation of JDK not JRE, and it needs to be version 1.7.x, not 1.6.x or 1.8.x.
 - Make sure your MySQL is running and that the application can access it with the credentials above
 
 #### Video Playback
