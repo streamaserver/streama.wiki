@@ -55,13 +55,13 @@ service tomcat7 stop
 rm -R /var/lib/tomcat7/webapps/ROOT
 ```
 
-###### ROOT.war is on local machine
+###### ROOT.war is on remote machine
 If you built the ROOT.war on your remote server, run
 ```
 cp ROOT.war /var/lib/tomcat7/webapps
 ```
 
-###### ROOT.war is on remote machine
+###### ROOT.war is on local machine
 If you built the ROOT.war on your local machine, run
 ```
 rsync -avzhP ROOT.war username@your-remote-server:/var/lib/tomcat7/webapps/
