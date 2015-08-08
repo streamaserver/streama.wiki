@@ -196,6 +196,11 @@ on your remote server, stop tomcat7 & remove old tomcat7 streama
 systemctl stop tomcat && rm -rf /opt/tomcat/webapps/stream.war
 ```
 
+Then you will want to place the war in the tomcat webapp directory
+```
+cp streama.war -t /opt/tomcat/webapps
+```
+
 #### Start Application
 ```
 systemctl start tomcat
