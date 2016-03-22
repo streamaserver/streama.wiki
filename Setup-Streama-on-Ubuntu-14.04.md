@@ -6,6 +6,10 @@ reboot
 ```
 reconnect afterward
 
+### Install git (if it is not installed)
+```
+apt-get install git
+```
 
 #### Setup Tomcat and MySQL
 ```
