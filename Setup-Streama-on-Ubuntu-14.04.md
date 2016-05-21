@@ -43,7 +43,7 @@ chown tomcat7:tomcat7 /data/streama
 This can be done either on your local machine or on the remote server
 ```
 cd /wherever/you/want/to/put/streama
-git clone git@github.com:dularion/streama.git
+git clone https://github.com/dularion/streama.git
 cd streama
 ./grailsw war ROOT.war -Dgrails.env=production
 ```
