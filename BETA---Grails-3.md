@@ -5,18 +5,24 @@ I reworked the entire application to run with grails3. please use with caution, 
 
 #Deployment
 Now running the application is easier than ever, you even have the option to run it with an embedded database, so no need for mysql! 
-####  for embedded database
+
+### Step 1: download the binary
+From the [releases page](https://github.com/dularion/streama/releases), find the newest BETA release and download the .war file. 
+
+### Step 2: java
 all you need is java! 
-just run the following command and you're all good to go! 
+Make sure you got java8 up and running in your command line. Using OpenJDK works just fine! 
+
+### Step 3: run
+when running, you can choose between h2 and mysql. H2 is an embedded database that persists the data in a file on your harddrive. This is the easiest way to get up and running. 
+##### Running with H2 as Database
 ```
 java -Dgrails.env=production-no-mysql -jar streama-[version].war
 ```
-Note: the database is not in-memory but a separate file created next to your war file, so your data isn't lost when you restart the app.
 
 
-####  for mysql database
-you will need java and mysql. 
-just run the following command and you're all good to go! 
+##### Running with MySQL as Database
+For this you will need to install mysql and have a database called streama with the username 'root' no password. 
 ```
 java -Dgrails.env=prod -jar streama-[version].war
 ```
@@ -27,4 +33,7 @@ Thanks to @jendib you can now use the "Local Video Files" Directory in the setti
 
 #### 2. So what about Video encoding and HTML5? Any news on auto-conversion? 
 Auto-Conversion is still something that I want to see for streama, but there is so much to consider when it comes to self-hosted instances, such as CPU-power for conversion, local dependencies such as ffmpeg, potentially using nodejs as the crawler/worker ... I am still planning this and trying to figure out a way to make it as comfortable to host as possible, but for now it is still up to you to convert videos into html5.  
+
+#### 3. How do I change the default MySQL credentials root & no-password to something more production worthy? 
+coming soon.. 
 
