@@ -35,5 +35,11 @@ Thanks to @jendib you can now use the "Local Video Files" Directory in the setti
 Auto-Conversion is still something that I want to see for streama, but there is so much to consider when it comes to self-hosted instances, such as CPU-power for conversion, local dependencies such as ffmpeg, potentially using nodejs as the crawler/worker ... I am still planning this and trying to figure out a way to make it as comfortable to host as possible, but for now it is still up to you to convert videos into html5.  
 
 #### 3. How do I change the default MySQL credentials root & no-password to something more production worthy? 
-coming soon.. 
+If your MySQL differs from the default 'root'@'localhost' with database 'streama' then you can use the attached application.yml to override the connection values. When running the app using `java -Dgrails.env=prod -jar streama-[version].war` make sure that the application.yml resides in the same directory as the .war file-
+
+
+#### 4. I get a 500 when starting the app using the above commands
+This is a common error when you try to run the app from a different directory. Make sure you first `cd` into the directory, where your .war file resides, and then run one of the above commands. 
+
+
 
