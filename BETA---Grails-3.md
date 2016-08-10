@@ -22,7 +22,7 @@ sudo apt-get install openjdk-8-jdk
 ### Step 3: run without Mysql
 when running, you can choose between h2 and mysql. H2 is an embedded database that persists the data in a file on your harddrive. This is the easiest way to get up and running. 
 ##### Running with H2 as Database
-```
+```bash
 # just run, war is executable!
 sudo ./streama-[version].war
 ```
@@ -68,7 +68,7 @@ environments:
 ```
 
 then run
-```
+```bash
 # just run, war is executable!
 sudo ./streama-[version].war
 ```
