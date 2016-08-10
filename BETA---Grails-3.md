@@ -23,7 +23,8 @@ sudo apt-get install openjdk-8-jdk
 when running, you can choose between h2 and mysql. H2 is an embedded database that persists the data in a file on your harddrive. This is the easiest way to get up and running. 
 ##### Running with H2 as Database
 ```
-java -Dgrails.env=production -jar streama-[version].war
+# just run, war is executable!
+sudo ./streama-[version].war
 ```
 
 And you're done! Once you see the console output `Grails application running at http://localhost:8080 in environment: production` you are set to go! just navigate to yourDomainName.com:8080 and you're set :) 
@@ -68,7 +69,8 @@ environments:
 
 then run
 ```
-java -Dgrails.env=prod -jar streama-[version].war
+# just run, war is executable!
+sudo ./streama-[version].war
 ```
 
 #FAQ
