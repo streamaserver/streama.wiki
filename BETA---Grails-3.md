@@ -19,14 +19,14 @@ Make sure you got java8 up and running in your command line. Using OpenJDK works
 ```
 sudo apt-get install default-jdk
 ```
-### Step 3: run
+### Step 3: run without Mysql
 when running, you can choose between h2 and mysql. H2 is an embedded database that persists the data in a file on your harddrive. This is the easiest way to get up and running. 
 ##### Running with H2 as Database
 ```
-java -Dgrails.env=production-no-mysql -jar streama-[version].war
+java -Dgrails.env=production -jar streama-[version].war
 ```
 
-
+### Step 3 alternative: run with Mysql
 ##### Running with MySQL as Database
 For this you will need to install mysql and have a database called streama with the username 'root' no password. 
 ```bash
@@ -34,8 +34,38 @@ For this you will need to install mysql and have a database called streama with 
 sudo apt-get install mysql-server
 sudo mysql_secure_installation
 sudo mysql_install_db
+```
 
-# then run
+then enable the mysql block in the config (and remove h2 block if desired)
+
+```yml
+# BEFORE
+environments:
+    production:
+        dataSource:
+#            driverClassName:  'com.mysql.jdbc.Driver'
+#            url: jdbc:mysql://localhost/streama
+#            username: root
+#            password:
+            driverClassName:  'org.h2.Driver'
+            url: jdbc:h2:./streama;MVCC=TRUE;LOCK_TIMEOUT=10000;DB_CLOSE_ON_EXIT=FALSE
+            username: root
+            password:
+
+
+# AFTER 
+environments:
+    production:
+        dataSource:
+            driverClassName:  'com.mysql.jdbc.Driver'
+            url: jdbc:mysql://localhost/streama
+            username: root
+            password:
+
+```
+
+then run
+```
 java -Dgrails.env=prod -jar streama-[version].war
 ```
 
