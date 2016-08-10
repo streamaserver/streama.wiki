@@ -9,6 +9,9 @@ Now running the application is easier than ever, you even have the option to run
 ### Step 1: download the binary
 From the [releases page](https://github.com/dularion/streama/releases), find the newest BETA release and download the .war file. 
 
+```
+ wget https://github.com/dularion/streama/releases/download/v1.0.6/streama-1.0.6.war
+```
 ### Step 2: java
 all you need is java! 
 Make sure you got java8 up and running in your command line. Using OpenJDK works just fine! 
