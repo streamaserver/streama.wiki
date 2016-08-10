@@ -17,7 +17,7 @@ From the [releases page](https://github.com/dularion/streama/releases), find the
 all you need is java! 
 Make sure you got java8 up and running in your command line. Using OpenJDK works just fine! 
 ```
-sudo apt-get install default-jdk
+sudo apt-get install openjdk-8-jdk
 ```
 ### Step 3: run without Mysql
 when running, you can choose between h2 and mysql. H2 is an embedded database that persists the data in a file on your harddrive. This is the easiest way to get up and running. 
@@ -25,6 +25,8 @@ when running, you can choose between h2 and mysql. H2 is an embedded database th
 ```
 java -Dgrails.env=production -jar streama-[version].war
 ```
+
+And you're done! Once you see the console output `Grails application running at http://localhost:8080 in environment: production` you are set to go! just navigate to yourDomainName.com:8080 and you're set :) 
 
 ### Step 3 alternative: run with Mysql
 ##### Running with MySQL as Database
