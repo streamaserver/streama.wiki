@@ -28,7 +28,13 @@ java -Dgrails.env=production-no-mysql -jar streama-[version].war
 
 ##### Running with MySQL as Database
 For this you will need to install mysql and have a database called streama with the username 'root' no password. 
-```
+```bash
+# first install mysql
+sudo apt-get install mysql-server
+sudo mysql_secure_installation
+sudo mysql_install_db
+
+# then run
 java -Dgrails.env=prod -jar streama-[version].war
 ```
 
