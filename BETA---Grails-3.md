@@ -15,7 +15,9 @@ From the [releases page](https://github.com/dularion/streama/releases), find the
 ### Step 2: java
 all you need is java! 
 Make sure you got java8 up and running in your command line. Using OpenJDK works just fine! 
-
+```
+sudo apt-get install default-jdk
+```
 ### Step 3: run
 when running, you can choose between h2 and mysql. H2 is an embedded database that persists the data in a file on your harddrive. This is the easiest way to get up and running. 
 ##### Running with H2 as Database
