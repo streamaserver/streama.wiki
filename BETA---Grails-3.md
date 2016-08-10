@@ -6,11 +6,12 @@ I reworked the entire application to run with grails3. please use with caution, 
 #Deployment
 Now running the application is easier than ever, you even have the option to run it with an embedded database, so no need for mysql! 
 
-### Step 1: download the binary
-From the [releases page](https://github.com/dularion/streama/releases), find the newest BETA release and download the .war file. 
+### Step 1: download the binary & config
+From the [releases page](https://github.com/dularion/streama/releases), find the newest BETA release and download the .war file and the configuration YAML. 
 
 ```
  wget https://github.com/dularion/streama/releases/download/v1.0.6/streama-1.0.6.war
+ wget https://github.com/dularion/streama/releases/download/v1.0.6/application.yml
 ```
 ### Step 2: java
 all you need is java! 
