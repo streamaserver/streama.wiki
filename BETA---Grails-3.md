@@ -89,3 +89,8 @@ This is a common error when you try to run the app from a different directory. M
 
 
 
+#### 5. How to run in background
+easiest is by installing something like byobu or screen and running it in one of the tabs :) 
+ALternatively, you can configure the programme as a service via init.d. There are several tutorials for that online for your perusal :) 
+
+
