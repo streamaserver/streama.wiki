@@ -4,7 +4,7 @@ Here you will find deployment info as well as FAQs.
 I reworked the entire application to run with grails3. please use with caution, especially when using an existing database. please backup everything before playing around with this beta :)
 
 # Up and Running
-1. Get the Java JDK 8
+1. Get and install java8
 2. download the current .war from [the releases page](https://github.com/dularion/streama/releases)
 3. execute with `sudo ./streama-[version].war`
 
