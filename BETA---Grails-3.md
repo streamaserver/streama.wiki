@@ -94,3 +94,12 @@ easiest is by installing something like byobu or screen and running it in one of
 ALternatively, you can configure the programme as a service via init.d. There are several tutorials for that online for your perusal :) 
 
 
+#### 6. How do I change the port? 
+You need to use application.yml alongside the war file. just add the following:
+```yml
+environments:
+   production:
+      server:
+          port: 80
+```
+
