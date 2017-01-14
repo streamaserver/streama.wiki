@@ -1,5 +1,5 @@
-Welcome to our Wiki for the grails3 BETA version of the app! 
-Here you will find deployment info as well as other FAQs.
+Welcome to our Wiki for the BETA Streama v1 of the app! 
+Here you will find deployment info as well as FAQs.
 
 I reworked the entire application to run with grails3. please use with caution, especially when using an existing database. please backup everything before playing around with this beta :)
 
