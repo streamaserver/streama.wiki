@@ -45,3 +45,27 @@ ALternatively, you can configure the programme as a service via init.d. There ar
 
 ### 8. How do I change the port? 
 You need to use application.yml alongside the war file. here is a [sample application.yml](https://github.com/dularion/streama/blob/master/docs/sample_application.yml) for you to work off of.
+
+
+### 9 How do I install it as a service?
+now with the executable war, you can just add the application as a service to systemctl.
+
+```bash
+# /etc/systemd/system/streama.service
+[Unit]
+Description=streama
+After=syslog.target
+
+[Service]
+User=streama
+ExecStart=/data/streama/streama-0.1.war
+SuccessExitStatus=143
+ConditionPathExists=/data/streama/streama-0.1.war
+
+[Install]
+WantedBy=multi-user.target
+```
+then just run
+```bash
+sudo systemctl start streama.service
+```
