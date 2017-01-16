@@ -7,7 +7,7 @@ I reworked the entire application to run with grails3. please use with caution, 
 1. Get and install java 8
 2. **download the current .war** from [the releases page](https://github.com/dularion/streama/releases)
 3. download the [sample_application.yml](https://raw.githubusercontent.com/dularion/streama/master/docs/sample_application.yml), name it **application.yml** and place it in the **same directory as the war** file
-3. execute with `sudo ./streama-[version].war`
+3. execute with **`sudo ./streama-[version].war`**
 
 And you're done! Once you see the console output  
 `Grails application running at http://localhost:8080 in environment: production`  
