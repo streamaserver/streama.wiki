@@ -7,7 +7,7 @@ I reworked the entire application to run with grails3. please use with caution, 
 1. Get and install java 8
 2. **download the current .war** from [the releases page](https://github.com/dularion/streama/releases)
 3. download the [sample_application.yml](https://raw.githubusercontent.com/dularion/streama/master/docs/sample_application.yml), name it **application.yml** and place it in the **same directory as the war** file
-3. execute with **`sudo ./streama-[version].war`**
+4. execute with **`sudo ./streama-[version].war`**
 
 And you're done! Once you see the console output  
 `Grails application running at http://localhost:8080 in environment: production`  
@@ -47,8 +47,9 @@ ALternatively, you can configure the programme as a service via init.d. There ar
 ### 8. How do I change the port? 
 You need to use application.yml alongside the war file. here is a [sample application.yml](https://github.com/dularion/streama/blob/master/docs/sample_application.yml) for you to work off of.
 
-
-### 9 How do I install it as a service?
+### 9 The .war file is not executable, what gives?
+If your .war file isnt executable after download, just change the permissions with `sudo chmod u+x streama-1.x.x.war`
+### 10 How do I install it as a service?
 now with the executable war, you can just add the application as a service to systemctl.
 
 ```bash
