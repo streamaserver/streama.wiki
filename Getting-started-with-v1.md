@@ -82,3 +82,7 @@ sudo systemctl enable streama.service
 # then just run
 sudo systemctl start streama.service
 ```
+
+### 11 Video playback
+if your videos won't play, make sure that they are HTML5 compatible. I will add video-conversion soon, but right now there is no conversion, so you have to rely on what your browser can handle. A quick and easy test is to open a new empty browser-tab and drag&amp;drop your video file in. If it shows up in a player, then it's a compatible format. If it downloads, it's incompatible. Also, of all browsers, Chrome supports most of the HTML5 formats as far as I know.
+            
