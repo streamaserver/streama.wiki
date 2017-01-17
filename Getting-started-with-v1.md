@@ -61,6 +61,7 @@ ln -s streama-[version].war streama.war
 
 # create the systemctl service
 vim /etc/systemd/system/streama.service
+# start streama.service content
 [Unit]
 Description=streama
 After=syslog.target
@@ -70,6 +71,7 @@ User=[USER TO RUN APP]
 ExecStart=/data/streama/streama.war
 SuccessExitStatus=143
 ConditionPathExists=/data/streama/streama.war
+# end streama.service content
 
 [Install]
 WantedBy=multi-user.target
