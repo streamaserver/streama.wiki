@@ -53,21 +53,30 @@ If your .war file isnt executable after download, just change the permissions wi
 now with the executable war, you can just add the application as a service to systemctl.
 
 ```bash
-# /etc/systemd/system/streama.service
+# go to the app directory, for example
+cd /data/streama
+
+# create link
+ln -s streama-[version].war streama.war
+
+# create the systemctl service
+vim /etc/systemd/system/streama.service
 [Unit]
 Description=streama
 After=syslog.target
 
 [Service]
-User=streama
-ExecStart=/data/streama/streama-0.1.war
+User=[USER TO RUN APP]
+ExecStart=/data/streama/streama.war
 SuccessExitStatus=143
-ConditionPathExists=/data/streama/streama-0.1.war
+ConditionPathExists=/data/streama/streama.war
 
 [Install]
 WantedBy=multi-user.target
-```
-then just run
-```bash
+
+# then enable the service
+sudo systemctl enable streama.service
+
+# then just run
 sudo systemctl start streama.service
 ```
