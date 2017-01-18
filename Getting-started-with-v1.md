@@ -1,7 +1,5 @@
-Welcome to our Wiki for the BETA Streama v1 of the app! 
+Welcome to our Wiki for the Streama v1 of the app! 
 Here you will find deployment info as well as FAQs.
-
-I reworked the entire application to run with grails3. please use with caution, especially when using an existing database. please backup everything before playing around with this beta :)
 
 # Up and Running
 1. Get and install java 8
