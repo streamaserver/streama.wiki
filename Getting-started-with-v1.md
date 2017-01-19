@@ -12,6 +12,19 @@ And you're done! Once you see the console output
  you are set to go! just navigate to localhost:8080 and you're set! Enjoy! :) 
 
 # FAQ
+- [1. How come the .war is executable?](#1-how-come-the-war-is-executable)
+- [2. Where is the data stored?](#2-where-is-the-data-stored)
+- [3. How do i install java?](#3-how-do-i-install-java)
+- [4. How do I hook in my existing file system](#4-how-do-i-hook-in-my-existing-file-system-so-that-i-dont-need-to-re-upload-each-video-file)
+- [5. Automatic Video Conversion](#5-so-what-about-video-encoding-and-html5-any-news-on-auto-conversion)
+- [6. When restarting the app, the data is gone](#6-when-restarting-the-app-the-data-is-gone)
+- [7. How to run in background](#7-how-to-run-in-background)
+- [8. How do I change the port?](#8-how-do-i-change-the-port)
+- [9 The .war file is not executable, what gives?](#9-the-war-file-is-not-executable-what-gives)
+- [10 How do I install it as a service?](#10-how-do-i-install-it-as-a-service)
+- [11 Video playback](#11-video-playback)
+
+
 ### 1. How come the .war is executable? 
 Internally, the application uses gradle and a plugin called gradle-boot. This plugin together with the overall setup of the application allows for the .war file to executable all by itself!  
 *Protip:* For a professional linux setup, use this feature to create a system service and run it by calling `sudo service streama start/stop/restart` :)
