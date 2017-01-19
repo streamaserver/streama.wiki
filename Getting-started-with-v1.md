@@ -27,7 +27,7 @@ If your MySQL differs from the default 'root'@'localhost' with database 'streama
 Make sure you got java8 up and running in your command line. Using OpenJDK works just fine! the below works for ubuntu. `sudo apt-get install openjdk-8-jdk`
 
 ### 4. How do I hook in my existing file system, so that I don't need to re-upload each Video file? 
-Thanks to @jendib you can now use the "Local Video Files" Directory in the settings page! Just point it to the root directory of your media collection and you will have a nifty file-browser the the manage-files popup for each episode/movie
+Thanks to @jendib you can now use the "Local Video Files" Directory in the settings page! Just point it to the root directory of your media collection and you will have a nifty file-browser showing a manage-files popup for each episode/movie
 
 ### 5. So what about Video encoding and HTML5? Any news on auto-conversion? 
 Auto-Conversion is still something that I want to see for streama, but there is so much to consider when it comes to self-hosted instances, such as CPU-power for conversion, local dependencies such as ffmpeg, potentially using nodejs as the crawler/worker ... I am still planning this and trying to figure out a way to make it as comfortable to host as possible, but for now it is still up to you to convert videos into html5.  
@@ -84,3 +84,4 @@ sudo systemctl start streama.service
 ### 11 Video playback
 if your videos won't play, make sure that they are HTML5 compatible. I will add video-conversion soon, but right now there is no conversion, so you have to rely on what your browser can handle. A quick and easy test is to open a new empty browser-tab and drag&amp;drop your video file in. If it shows up in a player, then it's a compatible format. If it downloads, it's incompatible. Also, of all browsers, Chrome supports most of the HTML5 formats as far as I know.
             
+Try this: `ffmpeg -i input.mkv -vcodec h264 -acodec aac -strict -2 output.mp4`
