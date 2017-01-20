@@ -5,7 +5,7 @@ Here you will find deployment info as well as FAQs.
 1. Get and install Java Development Kit 8 (Works JRE-only)
 2. **download the current .war** from [the releases page](https://github.com/dularion/streama/releases)
 3. download the [sample_application.yml](https://raw.githubusercontent.com/dularion/streama/master/docs/sample_application.yml), name it **application.yml** and place it in the **same directory as the war** file
-4. Open a terminal and execute this command (you don't havr to execute this command of you opened the terminal within a folder) **`cd /path/to/.war/file`**
+4. Open a terminal and execute this command (you don't have to execute this command of you opened the terminal within a folder) **`cd /path/to/.war/file`**
 4. execute with **`sudo ./streama-[version].war`** or if that doesn't work, **try this command `java -jar streama-[version].war`**
 
 And you're done! Once you see the console output  
