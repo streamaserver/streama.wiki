@@ -2,7 +2,7 @@ Welcome to our Wiki for Streama v1 of the app!
 Here you will find deployment info as well as FAQs.
 
 # Up and Running
-1. Get and install Java Development Kit 8
+1. Get and install Java Development Kit 8 (Works JRE-only)
 2. **download the current .war** from [the releases page](https://github.com/dularion/streama/releases)
 3. download the [sample_application.yml](https://raw.githubusercontent.com/dularion/streama/master/docs/sample_application.yml), name it **application.yml** and place it in the **same directory as the war** file
 4. Open a terminal and execute this command (you don't havr to execute this command of you opened the terminal within a folder) **`cd /path/to/.war/file`**
