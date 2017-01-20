@@ -1,15 +1,16 @@
-Welcome to our Wiki for the Streama v1 of the app! 
+Welcome to our Wiki for Streama v1 of the app! 
 Here you will find deployment info as well as FAQs.
 
 # Up and Running
 1. Get and install Java Development Kit 8
 2. **download the current .war** from [the releases page](https://github.com/dularion/streama/releases)
 3. download the [sample_application.yml](https://raw.githubusercontent.com/dularion/streama/master/docs/sample_application.yml), name it **application.yml** and place it in the **same directory as the war** file
-4. execute with **`sudo ./streama-[version].war` or if that doesn't work, try this command `java -jar streama-[version].war`**
+4. Open a terminal and execute this command (you don't havr to execute this command of you opened the terminal within a folder) **`cd /path/to/.war/file`**
+4. execute with **`sudo ./streama-[version].war`** or if that doesn't work, **try this command `java -jar streama-[version].war`**
 
 And you're done! Once you see the console output  
 `Grails application running at http://localhost:8080 in environment: production`  
- you are set to go! just navigate to localhost:8080 and you're set! Enjoy! :) 
+ you are set to go! just navigate to localhost:8080 and you will see a login screen, and the program is up and running. Enjoy! :) 
 
 # FAQ
 - [1. How come the .war is executable?](#1-how-come-the-war-is-executable)
