@@ -10,7 +10,7 @@ Here you will find deployment info as well as FAQs.
 
 And you're done! Once you see the console output  
 `Grails application running at http://localhost:8080 in environment: production`  
- you are set to go! just navigate to localhost:8080 and you will see a login screen, and the program is up and running. Enjoy! :) 
+ you are set to go! just navigate to localhost:8080 and you will see a login screen (default = admin/admin), and the program is up and running. Enjoy! :) 
 
 # FAQ
 - [1. How come the .war is executable?](#1-how-come-the-war-is-executable)
