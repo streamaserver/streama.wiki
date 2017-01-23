@@ -3,6 +3,7 @@ Welcome to the streama wiki!
 ## Version1 Guides
 [Installation Guide and FAQ for v1](https://github.com/dularion/streama/wiki/Getting-started-with-v1)  
 [Translating the app](https://github.com/dularion/streama/wiki/Translating-the-app)  
+[Setup for SSL](https://github.com/dularion/streama/wiki/SSL-with-v1)  
 
 
 ## Legacy Guides
