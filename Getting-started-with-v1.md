@@ -1,5 +1,5 @@
 Welcome to our Wiki for Streama v1 of the app! 
-Here you will find deployment info as well as FAQs.
+On this page you will find deployment info (mainly for Linux) as well as FAQs.
 
 # Up and Running
 1. Get and install Java Development Kit 8 (Works JRE-only)
@@ -10,7 +10,7 @@ Here you will find deployment info as well as FAQs.
 
 And you're done! Once you see the console output  
 `Grails application running at http://localhost:8080 in environment: production`  
- you are set to go! just navigate to localhost:8080 and you will see a login screen (default = admin/admin), and the program is up and running. Enjoy! :) 
+ you are set to go! just navigate to localhost:8080 and you will see a login screen (default = user:admin, pass:admin), and the program is up and running. Enjoy! :) 
 
 # FAQ
 - [1. How come the .war is executable?](#1-how-come-the-war-is-executable)
