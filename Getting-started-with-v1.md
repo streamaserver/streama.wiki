@@ -60,7 +60,7 @@ You need to use application.yml alongside the war file. here is a [sample applic
 ### 9 The .war file is not executable, what gives?
 If your .war file isnt executable after download, just change the permissions with `sudo chmod u+x streama-1.x.x.war`
 ### 10 How do I install it as a service?
-now with the executable war, you can just add the application as a service to systemctl.
+now with the executable war, you can just add the application as a service to systemctl (ubuntu 15+).
 
 ```bash
 # go to the app directory, for example
