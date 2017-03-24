@@ -34,8 +34,9 @@ Run the app using **`sudo ./streama-[version].war`**. Once you see the console o
 
 
 ### 1 The .war file is not executable
-If your .war file isnt executable after download, just change the permissions with `sudo chmod u+x streama-1.x.x.war`.
-How is this concept of an executable .war even possible? Internally, the application uses gradle and a plugin called gradle-boot. This plugin together with the overall setup of the application allows for the .war file to executable all by itself!  
+If your .war file isnt executable after download, just change the permissions with `sudo chmod u+x streama-1.x.x.war`.  
+   
+:information_source: How is this concept of an executable .war even possible? Internally, the application uses gradle and a plugin called gradle-boot. This plugin together with the overall setup of the application allows for the .war file to executable all by itself!  
 *Protip:* For a professional linux setup, use this feature to create a system service and run it by calling `sudo service streama start/stop/restart` :)
 
 ### 2. Where is the data stored?
