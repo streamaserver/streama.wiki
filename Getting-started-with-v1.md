@@ -21,7 +21,7 @@ Run the app using **`sudo ./streama-[version].war`**. Once you see the console o
 
 
 # FAQ
-- [1 The .war file is not executable](#1-the-war-file-is-not-executable)
+- [1. The .war file is not executable](#1-the-war-file-is-not-executable)
 - [2. Where is the data stored?](#2-where-is-the-data-stored)
 - [3. How do i install java?](#3-how-do-i-install-java)
 - [4. How do I hook in my existing file system](#4-how-do-i-hook-in-my-existing-file-system-so-that-i-dont-need-to-re-upload-each-video-file)
@@ -33,7 +33,7 @@ Run the app using **`sudo ./streama-[version].war`**. Once you see the console o
 - [11 Video playback](#11-video-playback)
 
 
-### 1 The .war file is not executable
+### 1. The .war file is not executable
 If your .war file isnt executable after download, just change the permissions with `sudo chmod u+x streama-1.x.x.war`.  
    
 :information_source: How is this concept of an executable .war even possible? Internally, the application uses gradle and a plugin called gradle-boot. This plugin together with the overall setup of the application allows for the .war file to executable all by itself!  
