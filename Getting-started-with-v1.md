@@ -2,18 +2,26 @@ Welcome to our Wiki for Streama v1 of the app!
 On this page you will find deployment info (mainly for Linux) as well as FAQs.
 
 # Up and Running
-1. **install java** Get and install Java Development Kit 8 (Works JRE-only)
-2. **download the current .war** from [the releases page](https://github.com/dularion/streama/releases)
-3. **application.yml** download the [sample_application.yml](https://raw.githubusercontent.com/dularion/streama/master/docs/sample_application.yml), name it **application.yml** and place it in the **same directory as the war** file
-4. **execution rights** - check to make sure you can execute the .war file. Change execution rights by using `sudo chmod u+x streama-vx.war`
-4. **run!** - execute with **`sudo ./streama-[version].war`**
+## 1. **install java** 
+Get and install Java Development Kit 8 (Works JRE-only)
 
-And you're done! Once you see the console output  
-`Grails application running at http://localhost:8080 in environment: production`  
+## 2. **download the current .war** 
+Download the latest war from [the releases page](https://github.com/dularion/streama/releases), for instance by using the terminal command `wget https://github.com/dularion/streama/releases/download/v1.0.19/streama-1.0.19.war` into the same directory. Suggestion: use `/data/streama` for the yml and the war and `/data/streama/files` for the uploaded files.
+## 4. **run!** - 
+Run the app using **`sudo ./streama-[version].war`**. Once you see the console output  
+`Grails application running at `http://localhost:8080` in environment: production`  
  you are set to go! just navigate to localhost:8080 and you will see a login screen (default = user:admin, pass:admin), and the program is up and running. Enjoy! :) 
 
+
+***
+
+:information_source: If something didn't work or you want to improve the workflow, see FAQs below. 
+
+***
+
+
 # FAQ
-- [1. How come the .war is executable?](#1-how-come-the-war-is-executable)
+- [1. The .war file is not executable](#1-how-come-the-war-is-executable)
 - [2. Where is the data stored?](#2-where-is-the-data-stored)
 - [3. How do i install java?](#3-how-do-i-install-java)
 - [4. How do I hook in my existing file system](#4-how-do-i-hook-in-my-existing-file-system-so-that-i-dont-need-to-re-upload-each-video-file)
