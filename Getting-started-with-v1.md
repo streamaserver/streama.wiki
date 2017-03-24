@@ -5,7 +5,7 @@ On this page you will find deployment info (mainly for Linux) as well as FAQs.
 ## 1. **install java** 
 Get and install Java Development Kit 8 (Works JRE-only)
 
-## 2. **download the current .war** 
+## 2. **download the .war and application.yml** 
 Download the latest war from [the releases page](https://github.com/dularion/streama/releases), for instance by using the terminal command `wget https://github.com/dularion/streama/releases/download/v1.0.19/streama-1.0.19.war` into the same directory. Suggestion: use `/data/streama` for the yml and the war and `/data/streama/files` for the uploaded files.
 ## 4. **run!**  
 Run the app using **`sudo ./streama-[version].war`**. Once you see the console output  
