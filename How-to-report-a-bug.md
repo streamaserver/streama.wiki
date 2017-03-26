@@ -23,3 +23,10 @@ Are you encountering a visual bug? Then provide a screenshot and the current Str
 
 ### Internal server error
 - Are you encountering an internal server error? Then please look in the console output of the running streama Application. The error usually looks like this: 
+
+![](http://i.imgur.com/K28hY2u.png)
+
+Please make sure when copying the stacktrace to catch the entire thing from the first ***ERROR*** to the last **at ...**. Use http://pastebin.com/ to provide the stacktrace. 
+
+### Not sure
+If you are not sure what the error might be, then please look in the server logs for the output that comes when you do the desired activity and provide any output that comes, if any, as well as check the browser console (f12) for any errors that might have come up there and copy them out either by screenshotting or copy-paste. If its a longer error, please use http://pastebin.com/
