@@ -4,14 +4,18 @@ First, please look at the FAQs to see if your issue has been addressed there. Th
 # Step 2: The basic info
 With each bug-report, make sure to provide the most basic information: 
 - What system are you running streama on? 
-- What browser and OS are you using? 
+- What browser are you using? 
+- What OS are you using? 
+- Does the error also occur in another browser / OS? if so, specify
 - What version of streama are you running? 
 - Did you use a release-version or did you compile the war from source? 
 
 Example: 
 ```
 system: Ubuntu 14.04
-browser: Chrome on OSX
+browser: Chrome
+os: OSX
+other systems: The error also occurs in Firefox
 streama: v1.0.21
 using release: yes
 ```
