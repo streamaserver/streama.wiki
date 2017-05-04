@@ -5,8 +5,8 @@ On this page you will find deployment info (mainly for Linux) as well as FAQs.
 Here is a video Tutorial of me setting it up: http://www.youtube.com/watch?v=GUcbVTrdNv8   
 Below you can find a step-by-step.
 
-## 1. **install java** 
-Get and install Java Development Kit 8 (Works JRE-only). I personally like to use openJDK. 
+## 1. **install Java** 
+Get and install Java 8 (JDK or JRE). OpenJDK is a preferred JDK. 
 
 ## 2. **download the .war and application.yml** 
 Download the latest war from [the releases page](https://github.com/dularion/streama/releases), for instance by using the terminal command `wget https://github.com/dularion/streama/releases/download/v1.0.21/streama-1.0.21.war` into the same directory. Suggestion: use `/data/streama` for the yml and the war and `/data/streama/files` for the uploaded files.
@@ -14,7 +14,7 @@ Download the latest war from [the releases page](https://github.com/dularion/str
 ## 3. **run!**  
 Run the app using **`sudo ./streama-[version].war`** or the failsafe option **`java -jar streama-[version].war`**. Once you see the console output  
 `Grails application running at http://localhost:8080 in environment: production`  
- you are set to go! just navigate to localhost:8080 and you will see a login screen (default = user:admin, pass:admin), and the program is up and running. Enjoy! :) 
+ you are set to go! just navigate to localhost:8080 and you will see a login screen (default = username:admin, password:admin), and the program is up and running. Enjoy! :) 
 
 
 # Upgrading from a previous version?
