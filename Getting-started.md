@@ -12,7 +12,7 @@ Get and install Java Development Kit 8 (Works JRE-only). I personally like to us
 Download the latest war from [the releases page](https://github.com/dularion/streama/releases), for instance by using the terminal command `wget https://github.com/dularion/streama/releases/download/v1.0.21/streama-1.0.21.war` into the same directory. Suggestion: use `/data/streama` for the yml and the war and `/data/streama/files` for the uploaded files.
 
 ## 3. **run!**  
-Run the app using **`sudo ./streama-[version].war`**. Once you see the console output  
+Run the app using **`sudo ./streama-[version].war`** or the failsafe option **`java -jar streama-[version].war`**. Once you see the console output  
 `Grails application running at http://localhost:8080 in environment: production`  
  you are set to go! just navigate to localhost:8080 and you will see a login screen (default = user:admin, pass:admin), and the program is up and running. Enjoy! :) 
 
