@@ -2,7 +2,7 @@ Welcome to our Wiki for Streama v1 of the app!
 On this page you will find deployment info (mainly for Linux) as well as FAQs.
 
 # Up and Running
-Here is a video Tutorial of me setting it up: http://www.youtube.com/watch?v=GUcbVTrdNv8   
+Here is a video Tutorial of **@dularion** setting it up: http://www.youtube.com/watch?v=GUcbVTrdNv8   
 Below you can find a step-by-step.
 
 ## 1. **install Java** 
