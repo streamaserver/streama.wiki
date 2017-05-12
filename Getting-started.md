@@ -82,11 +82,11 @@ Thanks to @jendib you can now use the "Local Video Files" Directory in the setti
 Auto-Conversion is still something that I want to see for streama, but there is so much to consider when it comes to self-hosted instances, such as CPU-power for conversion, local dependencies such as ffmpeg, potentially using nodejs as the crawler/worker ... I am still planning this and trying to figure out a way to make it as comfortable to host as possible, but for now it is still up to you to convert videos into html5.  
 
 ### 6. When restarting the app, the data is gone
-Don't worry, the data isn't lost, in fact it is persisted to a file called Streama.db. You just need to make sure to always start the app from the same directory each time. The easiest is to always start it from inside the folder or using systemctrl. 
+Don't worry, the data isn't lost, in fact it is persisted to a file called Streama.db. You just need to make sure to always start the app from the same directory each time. The easiest is to always start it from inside the folder or using systemctl. 
 
 ### 7. How to run in background
 easiest is by installing something like byobu or screen and running it in one of the tabs :) 
-ALternatively, you can configure the programme as a service via init.d. There are several tutorials for that online for your perusal :) 
+Alternatively, you can configure the programme as a service via init.d. There are several tutorials for that online for your perusal :) 
 
 
 ### 8. How do I change the port? 
