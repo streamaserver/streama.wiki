@@ -1,0 +1,48 @@
+# On the root of a domain
+1. On the settings page, set the `Base URL` that you will use after configuring nginx.
+EG: `http://example.com`
+
+2. Configure nginx:
+
+```
+server {
+listen 80 ;
+
+server_name example.com;
+
+location / {
+    proxy_pass http://localhost:8080;
+}
+}
+```
+
+# On a subdirectory
+1. On the settings page, set the `Base URL` that you will use after configuring nginx.
+EG: `http://example.com/streama`
+
+2. Set application.yml
+
+In the `application.yml` set:
+
+```
+environments:
+    production:
+        grails:
+            assets:
+                url: http://example.com/streama/assets/
+```
+
+3. Configure nginx:
+
+```
+server {
+listen 80 ;
+
+server_name example.com;
+
+location /streama/ {
+    rewrite ^/streama/(.*)$ /$1 break;
+    proxy_pass http://localhost:8080;
+}
+}
+```
