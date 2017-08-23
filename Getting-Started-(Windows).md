@@ -1,7 +1,7 @@
 # Getting Started with Streama on Windows
 How to get started with Streama on Windows PCs:
 ## Step 1 (JDK install)
-Download and install Java Development Kit from [here](www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 
+Download and install Java Development Kit from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 
 
 ## Step 2 (Downloading Streama)
 Head over to the [releases page](https://github.com/dularion/streama/releases), download the latest and move that into a chosen directory.
