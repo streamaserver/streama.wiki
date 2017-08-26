@@ -18,7 +18,7 @@
 `sudo mv ./build/libs/streama-[version].war /data/streama/streama.war`
 
 7. Fix permissions for the folder:  
-`sudo chown -R streamauser:streamauser /data/streama/`  
+`sudo chown -R streama:streama /data/streama/`  
 `sudo chmod -R 744 /data/streama/`
 
 8. Create the service:  
