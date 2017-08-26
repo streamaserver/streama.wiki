@@ -6,13 +6,13 @@ EG: `http://example.com`
 
 ```
 server {
-listen 80 ;
+  listen 80 ;
 
-server_name example.com;
+  server_name example.com;
 
-location / {
-    proxy_pass http://localhost:8080;
-}
+  location / {
+      proxy_pass http://localhost:8080;
+  }
 }
 ```
 
@@ -36,13 +36,13 @@ environments:
 
 ```
 server {
-listen 80 ;
+  listen 80 ;
 
-server_name example.com;
+  server_name example.com;
 
-location /streama/ {
-    rewrite ^/streama/(.*)$ /$1 break;
-    proxy_pass http://localhost:8080;
-}
+  location /streama/ {
+      rewrite ^/streama/(.*)$ /$1 break;
+      proxy_pass http://localhost:8080;
+  }
 }
 ```
