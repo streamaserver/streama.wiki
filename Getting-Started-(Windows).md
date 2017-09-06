@@ -12,4 +12,4 @@ Open CMD or Powershell and run these following commands
 cd path/to/streama/war/file
 java -jar streama-[version].war
 ```
-If you see the output `Grails application running at http://localhost:8080 in environment: production`, head to http://localhost:8080/, sign in with this account: username & password: admin, and you're set for your free self-hosted Netflix!
+If you see the output `Grails application running at http://localhost:8080 in environment: production`, head to http://localhost:8080/, use Username: admin and Password: admin to log in, and you're set for your free self-hosted Netflix!
