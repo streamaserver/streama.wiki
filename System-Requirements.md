@@ -1,0 +1,1 @@
+Since this project is still quite new, system requirements are currently not well established. We have observed that systems with less than **2GB RAM** fail to start the Streama server.
