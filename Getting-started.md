@@ -131,3 +131,6 @@ sudo systemctl start streama.service
 if your videos won't play or you don't have any sound, make sure that they are HTML5 compatible. I will add video-conversion soon, but right now there is no conversion, so you have to rely on what your browser can handle. A quick and easy test is to open a new empty browser-tab and drag&amp;drop your video file in. If it shows up in a player, then it's a compatible format. If it downloads, it's incompatible. The format that is most compatible is h264 for video and aac for audio. 
             
 Try this: `ffmpeg -i input.mkv -vcodec h264 -acodec aac -strict -2 output.mp4`
+
+### 12 How to use SQL instead of H3 as a datastore
+You need to use application.yml alongside the war file. here is a [sample application.yml](https://github.com/dularion/streama/blob/master/docs/sample_application.yml) for you to work off of. Here, just uncomment the sql-lines and comment out the h3 lines! 
