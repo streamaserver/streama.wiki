@@ -128,7 +128,7 @@ sudo systemctl start streama.service
 ```
 
 ### 11 Video playback
-if your videos won't play or you don't have any sound, make sure that they are HTML5 compatible. I will add video-conversion soon, but right now there is no conversion, so you have to rely on what your browser can handle. 
+if your videos won't play or you don't have any sound, make sure that they are HTML5 compatible. I will add video-conversion soon, but right now there is no conversion, so you have to rely on what your browser can handle.   
 A quick and easy test is to open a new empty browser-tab and drag&amp;drop your video file in. If it **shows up** in a player and **there is sound**, then it's a compatible format. If it downloads, it's incompatible for both. if it only plays the video, but without sound, the audio codec is incompatible. The format that is most compatible is h264 for video and aac for audio. 
             
 Try this: `ffmpeg -i input.mkv -vcodec h264 -acodec aac -strict -2 output.mp4`
