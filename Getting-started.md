@@ -57,7 +57,7 @@ Go to the web interface at [IP address]:8080 , and log in. Now check that your s
 - [8. How do I change the port?](#8-how-do-i-change-the-port)
 - [10 How do I install it as a service?](#10-how-do-i-install-it-as-a-service)
 - [11 Video playback](#11-video-playback)
-
+- [12 How to use SQL instead of H3 as a datastore](#12-how-to-use-sql-instead-of-h3-as-a-datastore)
 
 ### 1. The .war file is not executable
 If your .war file isnt executable after download, just change the permissions with `sudo chmod u+x streama-1.x.x.war`.  
