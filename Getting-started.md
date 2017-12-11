@@ -94,38 +94,8 @@ You need to use application.yml alongside the war file. here is a [sample applic
 
 
 ### 10 How do I install it as a service?
-now with the executable war, you can just add the application as a service to systemctl (ubuntu 15+).
-
-```bash
-# go to the app directory, for example
-cd /data/streama
-
-# create link
-ln -s streama-[version].war streama.war
-
-# create the systemctl service
-vim /etc/systemd/system/streama.service
-# start streama.service content
-[Unit]
-Description=streama
-After=syslog.target
-
-[Service]
-User=[USER TO RUN APP]
-ExecStart=/data/streama/streama.war
-SuccessExitStatus=143
-ConditionPathExists=/data/streama/streama.war
-# end streama.service content
-
-[Install]
-WantedBy=multi-user.target
-
-# then enable the service
-sudo systemctl enable streama.service
-
-# then just run
-sudo systemctl start streama.service
-```
+See the link below for service setup on Ubuntu 15+  
+https://github.com/dularion/streama/wiki/Running-as-a-service-(autostart)-on-Ubuntu-15-or-higher
 
 ### 11 Video playback
 if your videos won't play or you don't have any sound, make sure that they are HTML5 compatible. I will add video-conversion soon, but right now there is no conversion, so you have to rely on what your browser can handle.   
