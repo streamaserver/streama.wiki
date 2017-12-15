@@ -11,6 +11,8 @@ server {
   server_name example.com;
 
   location / {
+      proxy_set_header Host $host;
+      proxy_set_header X-Real-IP $remote_addr;
       proxy_pass http://localhost:8080;
   }
 }
@@ -41,6 +43,8 @@ server {
   server_name example.com;
 
   location /streama/ {
+      proxy_set_header Host $host;
+      proxy_set_header X-Real-IP $remote_addr;
       rewrite ^/streama/(.*)$ /$1 break;
       proxy_pass http://localhost:8080;
   }
