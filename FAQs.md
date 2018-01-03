@@ -38,7 +38,7 @@ Don't worry, the data isn't lost, in fact it is persisted to a file called Strea
 
 ### 7. How to run in background
 easiest is by installing something like byobu or screen and running it in one of the tabs :) 
-Alternatively, you can configure the programme as a service via init.d. There are several tutorials for that online for your perusal :) 
+Alternatively, you can configure the programme as a service via init.d. There are several tutorials for that online for your perusal :) But we also got one for you here [How do I install Streama as a Service](#10-how-do-i-install-it-as-a-service).
 
 
 ### 8. How do I change the port? 
