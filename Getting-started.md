@@ -42,6 +42,6 @@ Go to the web interface at [IP address]:8080 , and log in. Now check that your s
 
 ***
 
-:information_source: If something didn't work or you want to improve the workflow, see FAQs below. 
+:information_source: If something didn't work or you want to improve the workflow, check the [the dedicated FAQs Page](https://github.com/dularion/streama/wiki/FAQs). 
 
 ***
