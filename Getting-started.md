@@ -9,7 +9,7 @@ Below you can find a step-by-step.
 Get and install Java 8 (JDK or JRE). OpenJDK is a preferred JDK. 
 
 ## 2. **download the .war and application.yml** 
-Download the latest war from [the releases page](https://github.com/dularion/streama/releases), for instance by using the terminal command `wget https://github.com/dularion/streama/releases/download/v1.0.21/streama-1.0.21.war` into the same directory. Suggestion: use `/data/streama` for the yml and the war and `/data/streama/files` for the uploaded files.
+Download the latest war from [the releases page](https://github.com/dularion/streama/releases), for instance by using the terminal command `wget https://github.com/dularion/streama/releases/download/v1.4.2/streama-1.4.2.war` into the same directory. Suggestion: use `/data/streama` for the yml and the war and `/data/streama/files` for the uploaded files.
 
 ## 3. **run!**  
 Run the app using **`sudo ./streama-[version].war`** or the failsafe option **`java -jar streama-[version].war`**. Once you see the console output  
