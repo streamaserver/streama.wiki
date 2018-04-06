@@ -42,7 +42,7 @@ Alternatively, you can configure the programme as a service via init.d. There ar
 
 
 ### 8. How do I change the port? 
-You need to use application.yml alongside the war file. here is a [sample application.yml](https://github.com/dularion/streama/blob/master/docs/sample_application.yml) for you to work off of.
+By Default, streama uses the port :8080, so if you want to access the application you will have to do it via yourIp:8080 or someDomain.com:8080. If you dont want to use a port, you need to use the default http-port, which is 80. The easiest way is to just edit it in the settings of the application.yml. You need to download the [sample application.yml](https://github.com/dularion/streama/blob/master/docs/sample_application.yml), rename it to "application.yml" and place it next to the war file before executing it. Check in the sample_application.yml, there is the port 8080, you can simply change that to 80 and then you can access streama directly via IP or domain-name. 
 
 
 ### 10 How do I install it as a service?
