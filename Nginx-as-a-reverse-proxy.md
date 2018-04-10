@@ -10,6 +10,8 @@ server {
 
   server_name example.com;
 
+  client_max_body_size 128g; //allows larger files (like videos) to be uploaded.
+
   location / {
       proxy_set_header Host $host;
       proxy_set_header X-Real-IP $remote_addr;
@@ -41,6 +43,8 @@ server {
   listen 80 ;
 
   server_name example.com;
+
+  client_max_body_size 128g; //allows larger files (like videos) to be uploaded.
 
   location /streama/ {
       proxy_set_header Host $host;
