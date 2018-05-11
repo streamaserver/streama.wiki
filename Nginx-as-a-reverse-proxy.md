@@ -7,6 +7,7 @@ EG: `http://example.com`
 ```nginx
 server {
   listen 80;
+  listen [::]:80;
 
   server_name example.com;
 
@@ -42,7 +43,8 @@ environments:
 
 ```nginx
 server {
-  listen 80 ;
+  listen 80;
+  listen [::]:80;
 
   server_name example.com;
 
