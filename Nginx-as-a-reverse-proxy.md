@@ -1,16 +1,16 @@
-# On the root of a domain
+# On the root of a (sub)domain
 1. On the settings page, set the `Base URL` that you will use after configuring nginx.
 EG: `http://example.com`
 
 2. Configure nginx:
 
-```
+```nginx
 server {
   listen 80;
 
   server_name example.com;
 
-  client_max_body_size 128g; //allows larger files (like videos) to be uploaded.
+  client_max_body_size 128g; # allows larger files (like videos) to be uploaded.
 
   location / {
       proxy_set_header Host $host;
@@ -24,11 +24,11 @@ server {
 1. On the settings page, set the `Base URL` that you will use after configuring nginx.
 EG: `http://example.com/streama`
 
-2. Set application.yml
+2. Set `application.yml`
 
 In the `application.yml` set:
 
-```
+```yaml
 environments:
     production:
         grails:
@@ -38,13 +38,13 @@ environments:
 
 3. Configure nginx:
 
-```
+```nginx
 server {
   listen 80 ;
 
   server_name example.com;
 
-  client_max_body_size 128g; //allows larger files (like videos) to be uploaded.
+  client_max_body_size 128g; # allows larger files (like videos) to be uploaded.
 
   location /streama/ {
       proxy_set_header Host $host;
