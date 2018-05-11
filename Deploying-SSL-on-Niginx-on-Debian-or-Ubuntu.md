@@ -1,4 +1,4 @@
-This guide will show you how to use[Certbot](https://certbot.eff.org/) to automatically retrieve a free signed SSL certificate from https://letsencrypt.org/ and configure a Nginx reverse proxy to use it for Streama.
+This guide will show you how to use [Certbot](https://certbot.eff.org/) to automatically retrieve a free signed SSL certificate from https://letsencrypt.org/ and configure a Nginx reverse proxy to use it for Streama.
 
 Install `certbot` with the `nginx` plugin
 
