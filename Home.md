@@ -9,5 +9,6 @@ Welcome to the streama wiki!
 [Email-configuration](https://github.com/streamaserver/streama/wiki/Email-configuration)
 [Running Streama as a Linux-service (with autostart) (Ubuntu 15+)](https://github.com/streamaserver/streama/wiki/Running-as-a-service-(autostart)-on-Ubuntu-15-or-higher)
 # Contribution Guides
-[Setting it up for development](https://www.youtube.com/watch?v=hn9grcWbBFM&t=11s)  
+[Setting Streama up for development (Video Tutorial)](https://www.youtube.com/watch?v=hn9grcWbBFM&t=11s)
+[Setting Streama up for development (Text Tutorial)](https://github.com/streamaserver/streama/wiki/Local-Streama-Setup)  
 [Translating the app](https://github.com/dularion/streama/wiki/Translating-the-app)    
