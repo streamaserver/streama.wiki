@@ -10,6 +10,3 @@ Welcome to the streama wiki!
 # Contribution Guides
 [Setting it up for development](https://www.youtube.com/watch?v=hn9grcWbBFM&t=11s)
 [Translating the app](https://github.com/dularion/streama/wiki/Translating-the-app)  
-
-# Legacy Docs
-[Setup for SSL for v1](https://github.com/dularion/streama/wiki/SSL-with-v1)  
