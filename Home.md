@@ -12,4 +12,4 @@ Welcome to the streama wiki!
 [Translating the app](https://github.com/dularion/streama/wiki/Translating-the-app)  
 
 # Legacy Docs
-[Setup for SSL](https://github.com/dularion/streama/wiki/SSL-with-v1)  
+[Setup for SSL for v1](https://github.com/dularion/streama/wiki/SSL-with-v1)  
