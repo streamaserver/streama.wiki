@@ -8,6 +8,7 @@ Welcome to the streama wiki!
 * [Deploying SSL on Nginx on Debian or Ubuntu](https://github.com/streamaserver/streama/wiki/Deploying-SSL-on-Niginx-on-Debian-or-Ubuntu)  
 * [Email-configuration](https://github.com/streamaserver/streama/wiki/Email-configuration)
 * [Running Streama as a Linux-service (with autostart) (Ubuntu 15+)](https://github.com/streamaserver/streama/wiki/Running-as-a-service-(autostart)-on-Ubuntu-15-or-higher)
+* [Running Streama as a Linux service (with autostart) (Ubuntu 14 and below) using etc init.d](https://github.com/streamaserver/streama/wiki/Running-Streama-as-a-Linux-service-(with-autostart)-(Ubuntu-14-and-below)-using--etc-init.d-)
 
 # Contribution/Development Guides
 * [Setting Streama up for development (Video Tutorial)](https://www.youtube.com/watch?v=hn9grcWbBFM&t=11s)
