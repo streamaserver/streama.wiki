@@ -89,7 +89,7 @@ systemctl start tomcat
 systemctl enable tomcat
 ````
 
-###Installing MySql
+### Installing MySql
 
 You can get mysql from the main repositories using
 ```
