@@ -23,6 +23,9 @@ grails:
 For Gmail:
 
 ```
+environments:
+   production:
+     #See the [sample application.yml](https://github.com/dularion/streama/blob/master/docs/sample_application.yml) 
 grails:
    mail:
      host: smtp.gmail.com
@@ -42,6 +45,9 @@ grails:
 For Hotmail:
 
 ```
+environments:
+   production:
+     #See the [sample application.yml](https://github.com/dularion/streama/blob/master/docs/sample_application.yml) 
 grails:
    mail:
      host: smtp.live.com
