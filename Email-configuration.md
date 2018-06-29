@@ -9,7 +9,7 @@ For unencrypted SMTP:
 ```
 environments:
    production:
-     #See the [sample application.yml](https://github.com/dularion/streama/blob/master/docs/sample_application.yml) for reference
+     #See the sample application.yml (https://github.com/dularion/streama/blob/master/docs/sample_application.yml) for reference
 grails:
    mail:
      host: smtp.domain.com
@@ -25,7 +25,7 @@ For Gmail:
 ```
 environments:
    production:
-     #See the [sample application.yml](https://github.com/dularion/streama/blob/master/docs/sample_application.yml) 
+     #See the sample application.yml (https://github.com/dularion/streama/blob/master/docs/sample_application.yml) 
 grails:
    mail:
      host: smtp.gmail.com
@@ -47,7 +47,7 @@ For Hotmail:
 ```
 environments:
    production:
-     #See the [sample application.yml](https://github.com/dularion/streama/blob/master/docs/sample_application.yml) 
+     #See the sample application.yml (https://github.com/dularion/streama/blob/master/docs/sample_application.yml) 
 grails:
    mail:
      host: smtp.live.com
