@@ -7,6 +7,9 @@ You can also add mail server configuration in the application.yml.
 
 For unencrypted SMTP:
 ```
+environments:
+   production:
+     #See the [sample application.yml](https://github.com/dularion/streama/blob/master/docs/sample_application.yml) for reference
 grails:
    mail:
      host: smtp.domain.com
