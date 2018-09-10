@@ -32,5 +32,5 @@ Note that a Java-Style regex is used and that named capture groups are used to e
 Note: when multiple results are returned by the API, the first result is chosen and can be previewed by the user. 
 
 
-### Roadmap 
+# Roadmap 
 for the future we plan to integrate better recursiveness of this feature (currently limited to one directory hierarchy at a time). Also, we want to improve overall usability for a faster workflow. 
