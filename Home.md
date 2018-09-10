@@ -2,7 +2,6 @@ Welcome to the streama wiki!
 
 # Setup Guides
 * [Installation Guide](https://github.com/dularion/streama/wiki/Getting-started)  
-* [FAQs](https://github.com/dularion/streama/wiki/FAQs)  
 * [Installation Guide (Windows)](https://github.com/dularion/streama/wiki/Getting-Started-(Windows))  
 * [Installation Guide (Deutsch/German)(Maker-Tutorials.com)](https://maker-tutorials.com/eigene-streaming-seite-wie-netflix-mit-streama-und-einem-raspberry-pi-3/)  
 * [Deploying SSL on Nginx on Debian or Ubuntu](https://github.com/streamaserver/streama/wiki/Deploying-SSL-on-Niginx-on-Debian-or-Ubuntu)  
@@ -14,4 +13,11 @@ Welcome to the streama wiki!
 * [Setting Streama up for development (Video Tutorial)](https://www.youtube.com/watch?v=hn9grcWbBFM&t=11s)
 * [Setting Streama up for development (Text Tutorial)](https://github.com/streamaserver/streama/wiki/Local-Streama-Setup)  
 * [Translating the app](https://github.com/dularion/streama/wiki/Translating-the-app)    
-* [Compiling the source code](https://github.com/dularion/streama/wiki/Compiling-the-source-code)   
+* [Compiling the source code](https://github.com/dularion/streama/wiki/Compiling-the-source-code)
+
+# Knowledge Base 
+- [FAQs](https://github.com/dularion/streama/wiki/FAQs)  
+- [Streama regex Matcher for Batch File Adding](https://github.com/streamaserver/streama/wiki/Streama-regex-Matcher-for-Batch-File-Adding)
+- [How to report a bug](https://github.com/streamaserver/streama/wiki/How-to-report-a-bug)
+- [Video Codecs & Conversion](https://github.com/streamaserver/streama/wiki/Video-Codecs-&-Conversion)
+   
