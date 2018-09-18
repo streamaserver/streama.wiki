@@ -4,6 +4,7 @@ Welcome to the streama wiki!
 * [Installation Guide](https://github.com/dularion/streama/wiki/Getting-started)  
 * [Installation Guide (Windows)](https://github.com/dularion/streama/wiki/Getting-Started-(Windows))  
 * [Installation Guide (Deutsch/German)(Maker-Tutorials.com)](https://maker-tutorials.com/eigene-streaming-seite-wie-netflix-mit-streama-und-einem-raspberry-pi-3/)  
+* [Upgrading streama from a previous version](https://github.com/streamaserver/streama/wiki/Upgrading-Streama-from-a-previous-version)
 * [Deploying SSL on Nginx on Debian or Ubuntu](https://github.com/streamaserver/streama/wiki/Deploying-SSL-on-Niginx-on-Debian-or-Ubuntu)  
 * [Email-configuration](https://github.com/streamaserver/streama/wiki/Email-configuration)
 * [Running Streama as a Linux-service (with autostart) (Ubuntu 15+)](https://github.com/streamaserver/streama/wiki/Running-as-a-service-(autostart)-on-Ubuntu-15-or-higher)
