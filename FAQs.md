@@ -1,3 +1,28 @@
+# This is out of date, please see https://streamaserver.org/docs
+
+&nbsp;
+
+
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+
+
+&nbsp;&nbsp;
+
+
+&nbsp;
+
+
+&nbsp;
+
+
+
 # FAQ
 - [1. The .war file is not executable](#1-the-war-file-is-not-executable)
 - [2. Where is the data stored?](#2-where-is-the-data-stored)
