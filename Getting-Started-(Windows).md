@@ -1,3 +1,26 @@
+# This is out of date, please see https://streamaserver.org/docs
+
+&nbsp;
+
+
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+
+
+&nbsp;&nbsp;
+
+
+&nbsp;
+
+
+&nbsp;
+
 # Getting Started with Streama on Windows
 How to get started with Streama on Windows PCs:
 ## Step 1 (JDK install)
