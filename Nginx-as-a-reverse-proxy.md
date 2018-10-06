@@ -1,3 +1,28 @@
+# This is out of date, please see https://streamaserver.org/docs
+
+&nbsp;
+
+
+&nbsp;
+
+
+&nbsp;
+&nbsp;
+
+
+&nbsp;
+
+
+&nbsp;&nbsp;
+
+
+&nbsp;
+
+
+&nbsp;
+
+
+
 # On the root of a (sub)domain
 1. On the settings page, set the `Base URL` that you will use after configuring nginx.
 EG: `http://example.com`
