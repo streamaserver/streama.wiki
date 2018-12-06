@@ -28,7 +28,7 @@ This will allow you to upload a Video file directly, using regular http uploads.
 ### Option 2: External URL 
 Here you can input a url to an mp4 or mkv file if you have such a URL. Important note, this URL may not be barred behind a login or similar. 
 
-## Option 3: Local File (recommended)
+### Option 3: Local File (recommended)
 Here you get to browse the directories / files that are contained within your  "Local Video Files" directory. 
 This is a very convenient way to add videos, as it does not require extra uploading and allows for speedy media-adding. 
 
