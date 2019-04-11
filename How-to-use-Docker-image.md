@@ -82,4 +82,4 @@ services:
 Just run `docker-compose up -d` and browse <http://localhost:8080>
 
 
-_Written by @l33tness _
+_Written by @l33tness_
