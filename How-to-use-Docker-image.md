@@ -80,3 +80,6 @@ services:
 ```
 
 Just run `docker-compose up -d` and browse <http://localhost:8080>
+
+
+Written by @l33tness 
