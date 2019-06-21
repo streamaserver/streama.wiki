@@ -72,7 +72,7 @@ server {
   listen 80;
   listen [::]:80;
 
-  server_name YOUR_DNS.com;
+  server_name YOUR_DOMAIN.com;
 
   client_max_body_size 128g; # allows larger files (like videos) to be uploaded.
 
@@ -93,5 +93,10 @@ server {
   }
 }
 # END
+
+
+sudo ln -s /etc/nginx/sites-available/streama /etc/nginx/sites-enabled/streama 
+sudo service nginx reload
+sudo certbot --nginx -d YOUR_DOMAIN.com
 ```
 
