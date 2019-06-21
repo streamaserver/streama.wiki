@@ -26,6 +26,7 @@ Note: Not all of these pages have been migrated yet
 * [Installation Guide](https://github.com/dularion/streama/wiki/Getting-started)  
 * [Installation Guide (Windows)](https://github.com/dularion/streama/wiki/Getting-Started-(Windows))  
 * [Installation Guide (Deutsch/German)(Maker-Tutorials.com)](https://maker-tutorials.com/eigene-streaming-seite-wie-netflix-mit-streama-und-einem-raspberry-pi-3/)  
+* [Full streama setup on a clean Ubuntu18 with mysql, system.d & letsencrypt](https://github.com/streamaserver/streama/wiki/Full-streama-setup-on-a-clean-Ubuntu18-with-mysql,-system.d-&-letsencrypt)
 * [Upgrading streama from a previous version](https://github.com/streamaserver/streama/wiki/Upgrading-Streama-from-a-previous-version)
 * [Deploying SSL on Nginx on Debian or Ubuntu](https://github.com/streamaserver/streama/wiki/Deploying-SSL-on-Niginx-on-Debian-or-Ubuntu)  
 * [Email-configuration](https://github.com/streamaserver/streama/wiki/Email-configuration)
