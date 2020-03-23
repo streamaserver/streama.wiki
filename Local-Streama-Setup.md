@@ -1,9 +1,9 @@
 ### Step 1 - JDK
-- If you don't have it already, go ahead and download a copy of [JDK7 (Oracle)](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
+- If you don't have it already, go ahead and download a copy of [JDK8 (Oracle)]
 - install JDK as usual, make sure to let JDK add new variables to your system
 - After install, open up your command line and make sure the following outputs look correct: 
-  - `java -version`  - this should be something like 1.7.0_79
-  - `echo $JAVA_HOME` - this should be something like _/Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home_ or _/usr/lib/jvm/java-8-oracle_
+  - `java -version`  - this should be something like 1.8.0_144
+  - `echo $JAVA_HOME` - this should be something like _/Library/Java/JavaVirtualMachines/jdk1.8.0_144.jdk/Contents/Home_ or _/usr/lib/jvm/java-8-oracle_
 
 ### Step 2 - Clone the git repo
 - In your command line, or your favorite Git Application, clone this repo to your desired location. `git clone git@github.com:dularion/streama.git`.
@@ -22,7 +22,7 @@
 - navigate to the directory of the repo. for instance `cd /projects/streama`
 - on Windows, run `grailsw.bat run-war`
 - on a unix-system (Ubuntu, Mac, etc), run `./grailsw run-war`
-- This command will download the local version of grails and run the app under http://localhost:8080/streama
+- This command will download the local version of grails and run the app under http://localhost:8080
 
 
 ### Step 6 - Base Settings
