@@ -4,7 +4,7 @@
 # Create link a link to your installed version
 This is useful when you update streama you can just update the link:
 
-`ln -s streama-[version].war streama.war`
+`ln -s streama-[version].jar streama.jar`
 
 # Create the systemctl service
 `nano /etc/systemd/system/streama.service`
@@ -18,9 +18,9 @@ After=syslog.target
 
 [Service]
 User=[USER TO RUN APP]
-ExecStart=/data/streama/streama.war
+ExecStart=/data/streama/streama.jar
 SuccessExitStatus=143
-ConditionPathExists=/data/streama/streama.war
+ConditionPathExists=/data/streama/streama.jar
 # end streama.service content
 
 [Install]
