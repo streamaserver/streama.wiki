@@ -1,5 +1,4 @@
 
-_Welcome to our Wiki for Streama v1 of the app!_   
 On this page you will find deployment info (mainly for Linux).   
 For the FAQs, visit [the dedicated FAQs Page](https://github.com/dularion/streama/wiki/FAQs).
 
