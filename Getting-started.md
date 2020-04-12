@@ -22,7 +22,10 @@ Run the app using **`sudo ./streama-[version].war`** or the failsafe option **`j
 `Grails application running at http://localhost:8080 in environment: production`  
  you are set to go! just navigate to localhost:8080 and you will see a login screen (default = username:admin, password:admin), and the program is up and running. Enjoy! :) 
 
-
+## 4 Next steps 
+For production-purposes, you should consider running streama as a background-service and using mysql instead of the built-in h2 database, for backuping purposes and scalability. 
+- [Running streama as a service](https://github.com/streamaserver/streama/wiki/Running-as-a-service-(autostart)-on-Ubuntu-15-or-higher)
+- [Configuring MySQL](https://github.com/streamaserver/streama/wiki/FAQs#2-where-is-the-data-stored)
 
 ***
 
