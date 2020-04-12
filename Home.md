@@ -1,26 +1,3 @@
-# See https://streamaserver.org/docs for the latest information.
-Note: Not all of these pages have been migrated yet
-
-&nbsp;
-
-
-&nbsp;
-
-
-&nbsp;
-&nbsp;
-
-
-&nbsp;
-
-
-&nbsp;&nbsp;
-
-
-&nbsp;
-
-
-&nbsp;
 
 # Setup Guides
 * [Installation Guide](https://github.com/dularion/streama/wiki/Getting-started)  
