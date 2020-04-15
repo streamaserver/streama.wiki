@@ -21,4 +21,6 @@
 - [Streama regex Matcher for Batch File Adding](https://github.com/streamaserver/streama/wiki/Streama-regex-Matcher-for-Batch-File-Adding)
 - [How to report a bug](https://github.com/streamaserver/streama/wiki/How-to-report-a-bug)
 - [Video Codecs & Conversion](https://github.com/streamaserver/streama/wiki/Video-Codecs-&-Conversion)
+- [How to bulk-add content](https://github.com/streamaserver/streama/releases/tag/v1.2.3_beta)
+- [How the Multi-Profile feature works](https://github.com/streamaserver/streama/releases/tag/v1.6.0-RC10)
    
