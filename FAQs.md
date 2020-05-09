@@ -1,5 +1,5 @@
 # FAQ
-- [1. The .war file is not executable](#1-the-war-file-is-not-executable)
+- [1. The .jar file is not executable](#1-the-jar-file-is-not-executable)
 - [2. Where is the data stored?](#2-where-is-the-data-stored)
 - [3. How do i install java?](#3-how-do-i-install-java)
 - [4. How do I hook in my existing file system](#4-how-do-i-hook-in-my-existing-file-system-so-that-i-dont-need-to-re-upload-each-video-file)
@@ -11,17 +11,17 @@
 - [11 Video playback](#11-video-playback)
 - [12 How to use SQL instead of H3 as a datastore](#12-how-to-use-sql-instead-of-h3-as-a-datastore)
 
-### 1. The .war file is not executable
-If your .war file isnt executable after download, just change the permissions with `sudo chmod u+x streama-1.x.x.war`.  
+### 1. The .jar file is not executable
+If your .jar file isnt executable after download, just change the permissions with `sudo chmod u+x streama-1.x.x.jar`.  
    
-:information_source: How is this concept of an executable .war even possible? Internally, the application uses gradle and a plugin called gradle-boot. This plugin together with the overall setup of the application allows for the .war file to executable all by itself!  
+:information_source: How is this concept of an executable .jar even possible? Internally, the application uses gradle and a plugin called gradle-boot. This plugin together with the overall setup of the application allows for the .jar file to executable all by itself!  
 *Protip:* For a professional linux setup, use this feature to create a system service and run it by calling `sudo service streama start/stop/restart` :)
 
 ### 2. Where is the data stored?
 By default, the data is stored in an embedded, persistent database called H2. This database persists the data into a file adjacent to the .war file that was executed.  
 If you prefer the security of a mysql setup, use the [sample application.yml](https://github.com/dularion/streama/blob/master/docs/sample_application.yml) to configure the mysql connection. 
 
-If your MySQL differs from the default 'root'@'localhost' with database 'streama' then you can just change those values in the application.yml. When running the app using `./streama-[version].war` make sure that the application.yml is named correctly resides in the same directory as the .war file.
+If your MySQL differs from the default 'root'@'localhost' with database 'streama' then you can just change those values in the application.yml. When running the app using `./streama-[version].jar` make sure that the application.yml is named correctly resides in the same directory as the .jar file.
 
 
 ### 3. How do i install java?
@@ -55,5 +55,5 @@ A quick and easy test is to open a new empty browser-tab and drag&amp;drop your 
             
 Try this: `ffmpeg -i input.mkv -vcodec h264 -acodec aac -strict -2 output.mp4`
 
-### 12 How to use SQL instead of H3 as a datastore
-You need to use application.yml alongside the war file. here is a [sample application.yml](https://github.com/dularion/streama/blob/master/docs/sample_application.yml) for you to work off of. Here, just uncomment the sql-lines and comment out the h3 lines! 
+### 12 How to use SQL instead of H2 as a datastore
+You need to use application.yml alongside the war file. here is a [sample application.yml](https://github.com/dularion/streama/blob/master/docs/sample_application.yml) for you to work off of. Here, just uncomment the sql-lines and comment out the h2 lines! 
