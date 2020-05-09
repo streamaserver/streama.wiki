@@ -1,4 +1,4 @@
-When you have made adjustments to the source code, it is likely that you will want to create a new .war file and deploy it on your server. For this, you can use a simple command: 
+When you have made adjustments to the source code, it is likely that you will want to create a new .jar file and deploy it on your server. For this, you can use a simple command: 
 
 ```bash
 # for unix based systems
@@ -9,10 +9,10 @@ When you have made adjustments to the source code, it is likely that you will wa
 ```
 
 This will create 2 new .war files under `build/libs`, 
-- **streama-{version}.war**
-- **streama-{version}.war.original**
+- **streama-{version}.jar**
+- **streama-{version}.jar.original**
 
-all you will need is the **streama-{version}.war**. 
+all you will need is the **streama-{version}.jar**. 
 
 This file is an executable, so you can just copy it into your deployment directory / your server and start it as usual. 
 
