@@ -9,7 +9,7 @@
 - [8. How do I change the port?](#8-how-do-i-change-the-port)
 - [10 How do I install it as a service?](#10-how-do-i-install-it-as-a-service)
 - [11 Video playback](#11-video-playback)
-- [12 How to use SQL instead of H3 as a datastore](#12-how-to-use-sql-instead-of-h3-as-a-datastore)
+- [12 How to use SQL instead of H2 as a datastore](#12-how-to-use-sql-instead-of-h2-as-a-datastore)
 
 ### 1. The .jar file is not executable
 If your .jar file isnt executable after download, just change the permissions with `sudo chmod u+x streama-1.x.x.jar`.  
