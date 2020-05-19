@@ -32,7 +32,7 @@ cd /data/streama
 ## 3. **Download the .jar and create an application.yml** 
 Download the latest jar from the [releases page](https://github.com/dularion/streama/releases/latest), and then copy the jar file to your device.
 ```bash
-wget https://github.com/streamaserver/streama/releases/download/v1.8.3/streama-1.8.3.jar
+wget https://github.com/streamaserver/streama/releases/download/v1.9.1/streama-1.9.1.jar
 ```
 
 (Optional)
