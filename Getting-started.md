@@ -11,7 +11,7 @@ Get and install Java 8 (JDK or JRE). OpenJDK is a preferred JDK.
 **Java JRE**
 ```bash
 sudo apt update
-sudo apt install default-jre
+sudo apt install openjdk-8-jre
 ```
 
 OR
@@ -19,7 +19,7 @@ OR
 **Java JDK**
 ```bash
 sudo apt update
-sudo apt install default-jdk
+sudo apt install openjdk-8-jdk
 ```
 
 ## 2. **Create an install directory**
