@@ -38,7 +38,7 @@ wget https://github.com/streamaserver/streama/releases/download/v1.9.1/streama-1
 (Optional)
 A sample application.yml is avalible at _https://github.com/streamaserver/streama/blob/master/docs/sample_application.yml_
 ```bash
-wget https://github.com/streamaserver/streama/blob/master/docs/sample_application.yml
+wget https://raw.githubusercontent.com/streamaserver/streama/master/docs/sample_application.yml
 mv sample_application.yml application.yml
 ```
 
