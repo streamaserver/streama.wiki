@@ -15,7 +15,9 @@
 `sudo mkdir -p /data/streama`
 
 6. Move the built .war into /data/streama (replace [version] with the built version):  
-`sudo mv ./build/libs/streama-[version].war /data/streama/streama.war`
+`sudo mv ./build/libs/streama-[version].jar /data/streama/streama.jar`
+then
+`sudo chmod ug+x /data/streama/streama.jar`
 
 7. Fix permissions for the folder:  
 `sudo chown -R streama:streama /data/streama/`  
