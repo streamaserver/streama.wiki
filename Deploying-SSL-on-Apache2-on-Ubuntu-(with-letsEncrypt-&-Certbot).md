@@ -1,4 +1,4 @@
-# This is out of date, please see https://streamaserver.org/docs
+# This is out of date, please see https://docs.streama-project.com/
 
 &nbsp;
 
