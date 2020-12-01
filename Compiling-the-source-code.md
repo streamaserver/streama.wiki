@@ -8,7 +8,7 @@ When you have made adjustments to the source code, it is likely that you will wa
 ./gradlew.bat assemble
 ```
 
-This will create 2 new .war files under `build/libs`, 
+This will create 2 new .jar files under `build/libs`, 
 - **streama-{version}.jar**
 - **streama-{version}.jar.original**
 
