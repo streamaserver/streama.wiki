@@ -63,7 +63,7 @@ sudo journalctl -u streama -f #logs
 
 
 # nginx
-sudo apt-get -y install certbot nginx python-certbot-nginx
+sudo apt-get -y install certbot nginx python3-certbot-nginx
 sudo touch /etc/nginx/sites-available/streama
 vi /etc/nginx/sites-available/streama
 
