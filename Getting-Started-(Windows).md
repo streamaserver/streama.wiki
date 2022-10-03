@@ -4,7 +4,7 @@ How to get started with Streama on Windows PCs:
 Download and install Java Development Kit from [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 
 
 ## Step 2 (Downloading Streama)
-Head over to the [releases page](https://github.com/dularion/streama/releases), download the latest and move that into a chosen directory.
+Head over to the [releases page](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip), download the latest and move that into a chosen directory.
 
 ## Step 3 (Running Streama)
 Open CMD or Powershell and run these following commands
